@@ -1,0 +1,10 @@
+[
+	{
+		"ip": "192.168.0.130",
+		"port": 7777,
+		"action": "x4",
+		"name": "ESRP",
+		"new_server": false,
+		"test_server": false
+	}
+]
